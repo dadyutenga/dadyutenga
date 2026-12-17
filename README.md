@@ -1,6 +1,6 @@
 # Dadi Utenga
 
-Software Engineer focused on full-stack development, API architecture, and scalable web apps.
+Software Dev focused on full-stack development, API architecture, and scalable web apps.
 
 - **Focus:** Full-Stack · API Design · System Design · DevOps
 - **Open to:** Collaborations, consulting, and speaking
